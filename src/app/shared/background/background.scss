@@ -1,3 +1,6 @@
+// @use 'src/styles/obstracts/colors';
+@use '../../../styles/obstracts/colors.scss' as *;
+
 .background {
-    background-color: #F3F4F6;
+    background-color: $primary-background
 }
